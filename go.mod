@@ -15,7 +15,7 @@ require (
 	github.com/pion/webrtc/v4 v4.2.11
 	github.com/redis/go-redis/v9 v9.18.0
 	go.opentelemetry.io/otel v1.47.0
-	go.opentelemetry.io/otel/sdk v1.47.0
+	go.opentelemetry.io/otel/sdk v1.45.0
 	go.opentelemetry.io/otel/trace v1.47.0
 	golang.org/x/crypto v0.52.0
 	mellium.im/crypto v0.0.0-20241204192738-f3cc64cd1709
